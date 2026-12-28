@@ -77,7 +77,8 @@ public partial class BattleBrandColorPet : NCreatureVisuals
         if (NCombatRoom.Instance != null && NCombatRoom.Instance.Ui.Hand.InCardPlay)
             return;
         this.HideHoverTips();
-        NHoverTipSet.CreateAndShow(this.Bounds, hoverTips, HoverTip.GetHoverTipAlignment(this, 0.5f));
+        // NHoverTipSet.CreateAndShow(this.Bounds, hoverTips, HoverTip.GetHoverTipAlignment(this, 0.5f));
+        NHoverTipSet.CreateAndShow(this.Bounds, hoverTips, this.GetHoverTipAlignment(0.5f));
     }
 
     public void HideHoverTips() => NHoverTipSet.Remove(this.Bounds);
